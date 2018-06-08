@@ -1,4 +1,4 @@
-# Serial interface (e.g. for debugging)
+# [Tracing](https://github.com/beschaef/rtos/blob/benny/src/features/trace/mod.rs)
 
 ## Preliminary considerations
 * When should the tracing functionality be active?
