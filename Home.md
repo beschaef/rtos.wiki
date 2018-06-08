@@ -4,4 +4,4 @@ Welcome to the rtos wiki!
     1. [Serial interface](https://github.com/beschaef/rtos/wiki/Serial-interface)
     2. [Scheduler]()
     3. [Clock]()
-2. [Problems and Bugs during development]()
+2. [Problems and Bugs during development](https://github.com/beschaef/rtos/wiki/Problems-and-bugs-during-development)
