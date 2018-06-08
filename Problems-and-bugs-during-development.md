@@ -23,7 +23,7 @@ Sometimes, when switching between two tasks ([Task 1](https://github.com/beschae
 
 **Fix**
 ***
-### 3. Too fast writing to vga_buffer results in random/unwanted print positions on the screen**
+### 3. Too fast writing to vga_buffer results in random/unwanted print positions on the screen
 **Symptoms**
 
 **Assumptions/Guesses**
