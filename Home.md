@@ -2,5 +2,6 @@ Welcome to the rtos wiki!
 
 1. [Features](https://github.com/beschaef/rtos/wiki/Features)
     1. [Serial interface](https://github.com/beschaef/rtos/wiki/Serial-interface)
-    2. [](Scheduler)
+    2. [Scheduler]()
+    3. [Clock]()
 2. [Problems and Bugs during development]()
