@@ -5,7 +5,7 @@
 ### 1. page_faults during task switches
 **Symptoms**
 
-When switching between two tasks ([Task 1](https://github.com/beschaef/rtos/blob/benny/src/scheduler/mod.rs#L79), [Task 2](https://github.com/beschaef/rtos/blob/benny/src/scheduler/mod.rs#L102)) which respectively increment a number and display these on the screen, after some time a page_fault exception occurs
+When switching between two tasks ([Task 1](https://github.com/beschaef/rtos/blob/benny/src/scheduler/mod.rs#L58), [Task 2](https://github.com/beschaef/rtos/blob/benny/src/scheduler/mod.rs#L68)) which respectively increment a number and display these on the screen, after some time a page_fault exception occurs
 Task 1
 
 **Assumptions/Guesses**
