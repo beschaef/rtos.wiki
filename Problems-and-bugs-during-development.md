@@ -31,3 +31,12 @@ Sometimes, when switching between two tasks ([Task 1](https://github.com/beschae
 **Caus(es)**
 
 **Fix**
+
+### 4. Self-implemented sleep function not working
+**Symptoms**
+
+**Assumptions/Guesses**
+
+**Caus(es)**
+
+**Fix**
