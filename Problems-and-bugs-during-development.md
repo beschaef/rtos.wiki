@@ -19,6 +19,8 @@ Sometimes, when switching between two tasks ([Task 1](https://github.com/beschae
 
 **Assumptions/Guesses**
 
+* vga_buffer locks its write, trace locks its write to the serial port, too. 
+ 
 **Caus(es)**
 
 **Fix**
