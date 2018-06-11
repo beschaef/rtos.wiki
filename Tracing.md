@@ -8,6 +8,12 @@
     * timestamp
 
 ## Implementation details
+The Trace is an empty struct, wrapped by a spin::Mutex. Actually the trace writes on the stdio Port (0x03f8).
+To prevent Errors and or faults interrupts are disabled while writing.
+For easier usage the trace!() macro has three rules:
+ * no argument prints -> "function name - timestamp(tsc) - ""
+ * with argument prints -> "function name - timestamp(tsc) - "argument"
+ * with multiple arguments prints -> "function name - timestamp(tsc) - "text with arguments"
 
 
 ## Further enhancements
