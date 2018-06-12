@@ -1,5 +1,5 @@
 ## Preliminary considerations
-*Which data should a task store?
+    * Which data should a task store?
     * PID - to identify a Task
     * cpu_flags - because the interrupt throws this data
     * stack_pointer - to know where on it's on stack the task is
