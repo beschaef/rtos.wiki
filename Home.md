@@ -7,3 +7,4 @@ Welcome to the rtos wiki!
     4. [Tasks](https://github.com/beschaef/rtos/wiki/Tasks)
     5. [Tetris](https://github.com/beschaef/rtos/wiki/Tasks)
 2. [Problems and Bugs during development](https://github.com/beschaef/rtos/wiki/Problems-and-bugs-during-development)
+3. [Debugging](https://github.com/beschaef/rtos/wiki/Debugging)
