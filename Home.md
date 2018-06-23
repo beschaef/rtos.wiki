@@ -5,6 +5,7 @@ Welcome to the rtos wiki!
     2. [Scheduler]()
     3. [Clock](https://github.com/beschaef/rtos/wiki/Clock)
     4. [Tasks](https://github.com/beschaef/rtos/wiki/Tasks)
-    5. [Tetris](https://github.com/beschaef/rtos/wiki/Tasks)
+    5. [Tetris](https://github.com/beschaef/rtos/wiki/Tetris)
+    6. [Shell](https://github.com/beschaef/rtos/wiki/Shell)
 2. [Problems and Bugs during development](https://github.com/beschaef/rtos/wiki/Problems-and-bugs-during-development)
 3. [Debugging](https://github.com/beschaef/rtos/wiki/Debugging)
