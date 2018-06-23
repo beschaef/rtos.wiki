@@ -14,16 +14,17 @@ Sometimes, when switching between two tasks ([Task 1](https://github.com/beschae
 **Fix**
 
 ***
-### 2. Deadlocks during task switches
+### 2. Deadlocks
 **Symptoms**
 
 **Assumptions/Guesses**
-
 * vga_buffer locks its write, trace locks its write to the serial port, too. 
  
 **Caus(es)**
+* .lock() on several Mutex-guarded variables, e.g. PICS, TASKS, PIECES (Tetris), ...  
 
 **Fix**
+* usage of try_lock() and adequate treating of situations where the lock could not have been obtained
 ***
 ### 3. Too fast writing to vga_buffer results in random/unwanted print positions on the screen
 **Symptoms**
