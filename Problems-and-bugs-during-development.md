@@ -43,3 +43,13 @@ Sometimes, when switching between two tasks ([Task 1](https://github.com/beschae
 **Caus(es)**
 
 **Fix**
+
+### 5. Double Faults
+**Symptoms**
+(Random) Double Faults occur during runtime. Noticeable they often appear after dragging the qemu-window or resizing it. 
+
+**Assumptions/Guesses**
+
+**Caus(es)**
+
+**Fix**
