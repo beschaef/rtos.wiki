@@ -10,12 +10,12 @@
 ## Implementation details
 The Trace is an empty struct, wrapped by a spin::Mutex. Actually the trace writes on the stdio Port (0x03f8).
 To prevent Errors and or faults interrupts are disabled while writing.
+For a better usage and more detailed informations there are different leven for tracing. There is a simple macro to change the trace level. It is also possible to change the level in the running system.
+Also there are different macros for each trace level.
+ 
 For easier usage the trace!() macro has three rules:
- * no argument prints -> "function name - timestamp(tsc) - ""
- * with argument prints -> "function name - timestamp(tsc) - "argument"
- * with multiple arguments prints -> "function name - timestamp(tsc) - "text with arguments"
+ * no argument prints -> "travelevel - function name - timestamp(tsc) - ""
+ * with argument prints -> "travelevel - function name - timestamp(tsc) - "argument"
+ * with multiple arguments prints -> "travelevel - function name - timestamp(tsc) - "text with arguments"
 
-
-## Further enhancements
-* Possibility to set different tracing levels (e.g. sparse, verbose, all, ... )
 
