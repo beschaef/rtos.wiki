@@ -16,11 +16,14 @@ Sometimes, when switching between two tasks ([Task 1](https://github.com/beschae
 ***
 ### 2. Deadlocks
 **Symptoms**
+The system freeze.
 
 **Assumptions/Guesses**
+
 * vga_buffer locks its write, trace locks its write to the serial port, too. 
  
 **Caus(es)**
+
 * .lock() on several Mutex-guarded variables, e.g. PICS, TASKS, PIECES (Tetris), ...  
 
 **Fix**
@@ -28,12 +31,13 @@ Sometimes, when switching between two tasks ([Task 1](https://github.com/beschae
 ***
 ### 3. Too fast writing to vga_buffer results in random/unwanted print positions on the screen
 **Symptoms**
-
+wrong and unwanted ascii-symbols are printed to the screen.
 **Assumptions/Guesses**
-
+To fast writing to the vga_buffer.
 **Caus(es)**
-
+To fast writing to the vga_buffer.
 **Fix**
+Slow down the system. These bugs happend before we had any method to slow down a task or sleep or similiar things.
 ***
 ### 4. Self-implemented sleep function not working
 **Symptoms**
