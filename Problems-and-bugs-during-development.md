@@ -57,3 +57,13 @@ Slow down the system. These bugs happend before we had any method to slow down a
 **Caus(es)**
 
 **Fix**
+
+### 6. Shell - Random inputs which are not caused by user
+**Symptoms**
+Sometimes random characters appear on the shell. These are obviously not caused by any user input. 
+
+**Assumptions/Guesses**
+
+**Caus(es)**
+
+**Fix**
