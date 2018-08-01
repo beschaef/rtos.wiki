@@ -83,11 +83,24 @@ one_sec * (ms / 1000); // (one_sec * ms / 1000)
 
 **Fix**
 
-## 6. Shell - Random inputs which are not caused by user
+## 6. Shell - random inputs which are not caused by user
 **Symptoms**
-Sometimes random characters appear on the shell. These are obviously not caused by any user input. 
+Sometimes random characters appear on the shell. 
 
 **Assumptions/Guesses**
+These random characters may not be caused by any user input. 
+**Caus(es)**
+
+**Fix**
+
+## 7. Shell - High CPU usage of shell task
+**Symptoms**
+
+The CPU usage of shell task raises enormously when a task is started and during runtime of this task.
+
+**Assumptions/Guesses**
+
+
 
 **Caus(es)**
 
