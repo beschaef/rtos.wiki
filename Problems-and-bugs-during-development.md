@@ -13,11 +13,11 @@ Not sure where it came from. Dissappeared while the system get more stable.
 
 **Caus(es)**
 
-Not sure where it came from. Dissappeared while the system get more stable.
+Not sure where it came from. Disappeared while the system get more stable.
 
 **Fix**
 
-Not sure where it came from. Dissappeared while the system get more stable.
+Not sure where it came from. Disappeared while the system get more stable.
 
 ***
 ## 2. Deadlocks
@@ -98,10 +98,11 @@ These random characters may not be caused by any user input.
 
 The CPU usage of shell task raises enormously when a task is started and during runtime of this task.
 
-**Assumptions/Guesses**
-
-
-
 **Caus(es)**
 
+When the flag [TASK_STARTED](https://github.com/beschaef/rtos/blob/v1.0/src/tasks/mod.rs#L762) was set to true,
+the code of the shell task looped permanently, which caused the high cpu usage. 
+
 **Fix**
+
+After adding an [else-block](https://github.com/beschaef/rtos/blob/v1.0/src/tasks/mod.rs#L768), the shell task sleeps for 100 ms when a task is running. This reduced the cpu usage of the shell task significantly.
