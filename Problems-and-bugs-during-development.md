@@ -132,9 +132,11 @@ missing lifetime specifier
 ```
 
 **Caus(es)**
+
 Using strings as field in the [TaskData]() struct requires to pass lifetime specifiers.
 
 **Fix**
+
 Due to lack of time this has not been implemented but can be enhanced to provide a smoother handling of tasks:
 * adjustment of TaskData struct (lifetime parameter)
 * htop should be changed to be able to handle strings generally and strings with big lengths
