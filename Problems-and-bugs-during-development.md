@@ -122,3 +122,20 @@ the code of the shell task looped permanently, which caused the high cpu usage.
 **Fix**
 
 After adding an [else-block](https://github.com/beschaef/rtos/blob/v1.0/src/tasks/mod.rs#L768), the shell task sleeps for 100 ms when a task is running. This reduced the cpu usage of the shell task significantly from ~80% to 0 - 1%.
+
+## 8. Task identification with strings (without lifetime parameter) causes compiler issue
+**Symptoms**
+
+If using a string instead of chars to identify a task (beneath the PID) the following compiler error shows up:
+```bash
+missing lifetime specifier
+```
+
+**Caus(es)**
+Using strings as field in the [TaskData]() struct requires to pass lifetime specifiers.
+
+**Fix**
+Due to lack of time this has not been implemented but can be enhanced to provide a smoother handling of tasks:
+* adjustment of TaskData struct (lifetime parameter)
+* htop should be changed to be able to handle strings generally and strings with big lengths
+
