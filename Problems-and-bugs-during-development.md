@@ -106,6 +106,7 @@ These random characters may not be caused by any user input but by other signals
 Actually this input was caused by mouse events. If bit 1 of the byte on port 0x64 is set, there is some user input. With bit 5 of this byte one can distinguish between mouse and keyboard events.  In a first implementation we have'nt realized this separation.
 
 **Fix**
+
 Checked bit 5 of byte on port 0x64 to prevent mouse inputs [TODO]().
 
 ## 7. Shell - High CPU usage of shell task
